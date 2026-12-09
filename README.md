@@ -1,16 +1,16 @@
 # Slink
 
-Slink is a Snake game in Python where the walls close in on you while you play. I made it for CSC 124 at American University. It uses only tkinter, so there is nothing extra to install.
+Slink is a Snake game in Python where the walls close in on you while you play. It uses only tkinter, so there is nothing extra to install.
 
 ## How to play
 
-Use the arrow keys to move the snake and eat the red apples. Each apple gives you 1 point and makes the snake longer. Your score shows in the window title.
+Use the arrow keys to move the snake and eat the apples. Each apple gives you 1 point and makes the snake longer. 
 
 You lose if you hit a wall or hit your own body. Press R any time to start over.
 
-The twist is the shrinking arena. Every 4 apples the walls close in by 1 cell on all four sides. Before it happens, the cells that are about to become wall flash light red. If part of your snake is still in the red cells when the walls try to close, the walls wait until you are all the way out, so you never die for something you could not fix.
+My improvemnet is the shrinking arena. Every 4 apples the walls close in by 1 cell on all four sides. Before it happens, the cells that are about to become wall flash light red. 
 
-The arena stops at 10 by 10 so the game never runs out of space. After that the game gets harder by getting faster. The snake speeds up a little every 2 apples, up to a top speed.
+The arena stops at 10 by 10 so the game never runs out of space. After that the game gets harder by getting faster. The snake speeds up a little bit every 2 apples.
 
 ## How to run it
 
@@ -46,7 +46,7 @@ The code has three parts. The settings are at the top. The game rules are functi
 
 - `slink.py` the game
 - `test_slink.py` the tests
-- `claude_code_chat.txt` export of the Claude Code session I used to build it
+- `claude_code_chat.txt` export of the Claude Code conversation session I used to build it
 
 ## How I built it
 
